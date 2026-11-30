@@ -1,4 +1,4 @@
-# 🤖 Interactive RAG Chatbot from Scratch!
+# 🤖 Interactive RAG Chatbot from Scratch
 
 An end-to-end **Retrieval-Augmented Generation (RAG)** pipeline built from scratch using Python. This project allows users to upload PDF documents and have context-aware conversations with the data using **Gemini 2.5 Flash**.
 
